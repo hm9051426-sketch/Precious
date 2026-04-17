@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Activity 1: International Player</title>
+	</head>
+	
+	
+	<body>
+		<p>Hello! I am <strong>Precious Hanna / Mendoza</strong> 💜!</p>
+		<p>I am a &#127952 volleyball player.</p>
+		<p>These are my top 3 <em>Best Middle Blockers</em> in International level:</p>
+		
+		<u><i>1</i></u>
+		<img src="images/lucas.jpg" alt="Lucas picure wearing blue jersey" width="150">
+		&nbsp; &nbsp;
+		<u><i>2</i></u>
+		<img src="images/maxwell.jpg" alt="Photo of maxwell wearing his jersey number 17" width="150">
+		&nbsp; &nbsp;
+		<u><i>3</i></u>
+		<img src="images/srecko.jpg" alt="Photo of srecko wearing his jersey number 20" width="150">
+		
+		<p>Click the following links to know more about them!</p>
+		
+		<i>1</i>
+		<a href="https://en.wikipedia.org/wiki/Lucas_Saatkamp" target="_blank">Lucas Saatcamp</a>
+		&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+		<i>2</i>
+		<a href="https://en.wikipedia.org/wiki/Maxwell_Holt" target="_blank">Maxwell Holt</a>
+		&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;	&nbsp; &nbsp;	
+		<i>3</i>
+		<a href="https://en.wikipedia.org/wiki/Sre%C4%87ko_Lisinac" target="_blank">Srecko Lisinac</a>
+	</body>
+</html>
